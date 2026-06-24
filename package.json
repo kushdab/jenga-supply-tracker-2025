@@ -1,0 +1,14 @@
+{
+  "name": "jenga-supply-tracker-2025",
+  "version": "1.0.0",
+  "description": "Construction supply and inventory dashboard",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node index.ts",
+    "build": "tsc index.ts --outDir dist"
+  },
+  "dependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.1"
+  }
+}
